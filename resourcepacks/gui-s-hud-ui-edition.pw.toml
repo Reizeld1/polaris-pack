@@ -1,0 +1,12 @@
+name = "Gui's HUD & UI Edition"
+filename = "Gui's HUD & UI Edition.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5RQ83fJR/versions/JlXrJekH/Gui%27s%20HUD%20%26%20UI%20Edition.zip"
+hash-format = "sha1"
+hash = "239a23e562b35f0402558804bf0a1b83f28af6b0"
+
+[update.modrinth]
+mod-id = "5RQ83fJR"
+version = "JlXrJekH"

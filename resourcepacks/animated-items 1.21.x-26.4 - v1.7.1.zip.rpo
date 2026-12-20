@@ -1,0 +1,82 @@
+{
+    resources: {
+        diamond: true,
+        emerald: true,
+        ironIngot: true,
+        goldIngot: true,
+        copperIngot: true,
+        netheriteIngot: true,
+        resinBrick: true,
+        resinClump: true,
+        amethystShard: true,
+        slimeBall: true,
+        blazeRod: true,
+        breezeRod: true,
+        glowIncSac: true,
+        glowstoneDust: true,
+        fireCharge: true,
+        echoShard: true
+    },
+    tools: {
+        ironSword: true,
+        copperSword: true,
+        goldenSword: true,
+        diamondSword: true,
+        netheriteSword: true,
+        spectralArrow: true,
+        lavaBucket: true,
+        waterBucket: true,
+        bucketOfCod: true,
+        bucketOfSalmon: true,
+        bucketOfTropicalFish: true,
+        bucketOfPufferfish: true,
+        bucketOfTadpole: true,
+        bucketOfAxolotl: true,
+        bucketOfSulfurCube: true
+    },
+    armor: {
+        goldArmor: true,
+        ironArmor: true,
+        copperArmor: true,
+        diamondArmor: true,
+        netheriteArmor: true
+    },
+    consumables: {
+        glowBerries: true,
+        goldenApple: true,
+        goldenCarrot: true,
+        trialKey: true,
+        ominousTrialKey: true,
+        ominousBottle: true,
+        windCharge: true,
+        eyeOfEnder: true,
+        endCrystal: true
+    },
+    blocks: {
+        torch: true,
+        soulTorch: true,
+        copperTorch: true,
+        lantern: true,
+        soulLantern: true,
+        copperLantern: true,
+        campfire: true,
+        soulCampfire: true
+    },
+    toolTrims: {
+        itemTrims: true
+    },
+    combatExpansion: {
+        cutlass: true,
+        ironDagger: true,
+        diamondDagger: true,
+        netheriteDagger: true,
+        goldenKatana: true,
+        ironKatana: true,
+        diamondKatana: true,
+        netheriteKatana: true,
+        goldenClaymore: true,
+        ironClaymore: true,
+        diamondClaymore: true,
+        netheriteClaymore: true
+    }
+}

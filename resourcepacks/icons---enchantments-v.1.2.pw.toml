@@ -1,0 +1,12 @@
+name = "Icons - Enchantments v.1.2"
+filename = "Icons - Enchantments v.1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3cROwIvM/versions/MPeT6jtv/Icons%20-%20Enchantments%20v.1.2.zip"
+hash-format = "sha1"
+hash = "b5d593533143fbdf1770a6274d4652e4b0153eba"
+
+[update.modrinth]
+mod-id = "3cROwIvM"
+version = "MPeT6jtv"

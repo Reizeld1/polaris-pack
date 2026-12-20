@@ -1,0 +1,13 @@
+name = "Modern Vanilla HUD & GUI"
+filename = ""
+side = "client"
+pagina = "https://www.curseforge.com/minecraft/texture-packs/modern-vanilla-hud-and-gui"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = ""
+
+[update.curseforge]
+project-id = 1773535
+file-id = 10357124

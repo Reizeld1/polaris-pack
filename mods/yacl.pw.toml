@@ -1,0 +1,12 @@
+name = "YetAnotherConfigLib"
+filename = "yet_another_config_lib_v3-3.9.12+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar"
+hash-format = "sha1"
+hash = "3b4039c9b0616a9d37b8fd3bcc3627566d82a995"
+
+[update.modrinth]
+mod-id = "1eAoo2KR"
+version = "f3Fh91cl"

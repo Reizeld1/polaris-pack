@@ -1,0 +1,12 @@
+name = "TCDCommons API"
+filename = "tcdcommons-5.11.0+fn-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Eldc1g37/versions/wR4oQzFe/tcdcommons-5.11.0%2Bfn-26.4.jar"
+hash-format = "sha1"
+hash = "cd5467550158ba3619d0c334adb182c5711521ae"
+
+[update.modrinth]
+mod-id = "Eldc1g37"
+version = "wR4oQzFe"

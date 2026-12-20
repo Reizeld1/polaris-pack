@@ -1,0 +1,18 @@
+name = "26.4 Ben's Bundles 1.4"
+filename = "26.4 Ben's Bundles 1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/P1pCfFcQ/versions/M5cttEAo/Ben%27s%20Bundles%201.4.zip"
+hash-format = "sha1"
+hash = "c5abc3bd14b62e8e4abd527c9b2d219517a1d226"
+
+[update.modrinth]
+mod-id = "P1pCfFcQ"
+version = "M5cttEAo"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Ben's Bundles 1.4.zip"
+borrar = []
+renombrar = []

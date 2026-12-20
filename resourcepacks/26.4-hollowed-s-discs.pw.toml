@@ -1,0 +1,18 @@
+name = "26.4 Hollowed's Discs"
+filename = "26.4 Hollowed's Discs.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kylj64gF/versions/DkjJNSwm/%C2%A7b%C2%A7lHollowed%27s%20Discs.zip"
+hash-format = "sha1"
+hash = "1532b97c39c07f1404e86a688f4aadcb812a3888"
+
+[update.modrinth]
+mod-id = "kylj64gF"
+version = "DkjJNSwm"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Hollowed's Discs.zip"
+borrar = []
+renombrar = []

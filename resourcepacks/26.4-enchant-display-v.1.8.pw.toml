@@ -1,0 +1,18 @@
+name = "26.4 Enchant Display v.1.8"
+filename = "26.4 Enchant Display v.1.8.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sDjhAz4E/versions/ftPjPEXZ/Enchant%20Display%20v.1.8.zip"
+hash-format = "sha1"
+hash = "25aca888be134f056b719dba3cb41dbc5cd5a304"
+
+[update.modrinth]
+mod-id = "sDjhAz4E"
+version = "ftPjPEXZ"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Enchant Display v.1.8.zip"
+borrar = []
+renombrar = []

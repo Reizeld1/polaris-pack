@@ -1,0 +1,12 @@
+name = "Mace Fusion 3"
+filename = "Mace Fusion 3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8262nqZo/versions/Z3JtFYNf/Mace%20Fusion%203.zip"
+hash-format = "sha1"
+hash = "5b6ed81eded1ecddb40868d7ad848a54abe17694"
+
+[update.modrinth]
+mod-id = "8262nqZo"
+version = "Z3JtFYNf"

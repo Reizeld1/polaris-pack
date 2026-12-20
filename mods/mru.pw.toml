@@ -1,0 +1,12 @@
+name = "MRU"
+filename = "mru-1.0.46+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Dy2vA1wR/mru-1.0.46%2B26.4-fabric.jar"
+hash-format = "sha1"
+hash = "f76a0c8493905d94543df4763bd8d7d9dbe1def5"
+
+[update.modrinth]
+mod-id = "SNVQ2c0g"
+version = "Dy2vA1wR"

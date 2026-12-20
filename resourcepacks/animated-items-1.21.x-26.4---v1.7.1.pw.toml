@@ -1,0 +1,12 @@
+name = "animated-items 1.21.x-26.4 - v1.7.1"
+filename = "animated-items 1.21.x-26.4 - v1.7.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip"
+hash-format = "sha1"
+hash = "1ff2c1a87aac66a7f97af4ca0020f3bfa1531af4"
+
+[update.modrinth]
+mod-id = "uBBepXuH"
+version = "dTBLoIsL"

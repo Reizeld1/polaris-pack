@@ -1,0 +1,12 @@
+name = "Sun & Moon Fusion 3"
+filename = "Sun & Moon Fusion 3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lhu1mjD6/versions/2lHp7xSa/Sun%20%26%20Moon%20Fusion%203.zip"
+hash-format = "sha1"
+hash = "3abe74b27bcbaffa6c70bdcee99ff7484e43b5b9"
+
+[update.modrinth]
+mod-id = "Lhu1mjD6"
+version = "2lHp7xSa"

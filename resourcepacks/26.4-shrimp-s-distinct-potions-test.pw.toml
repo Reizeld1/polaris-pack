@@ -1,0 +1,18 @@
+name = "26.4 Shrimp's Distinct Potions [TEST]"
+filename = "26.4 Shrimp's Distinct Potions [TEST].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q960kOT8/versions/UFxsQM8P/Shrimp%27s%20Distinct%20Potions%20%5BTEST%5D.zip"
+hash-format = "sha1"
+hash = "51676bd07d8e4b687e6a401799d0d65abbcc667a"
+
+[update.modrinth]
+mod-id = "Q960kOT8"
+version = "UFxsQM8P"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Shrimp's Distinct Potions [TEST].zip"
+borrar = []
+renombrar = []

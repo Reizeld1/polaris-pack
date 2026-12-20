@@ -1,0 +1,18 @@
+name = "26.4 Enchantment Enhancements v3.0"
+filename = "26.4 Enchantment Enhancements v3.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UvPRRT07/versions/XGRf9bYg/Enchantment%20Enhancements%20v3.0.zip"
+hash-format = "sha1"
+hash = "a06d285822b772c8c903d89ccaf8b5b17798feeb"
+
+[update.modrinth]
+mod-id = "UvPRRT07"
+version = "XGRf9bYg"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Enchantment Enhancements v3.0.zip"
+borrar = []
+renombrar = []

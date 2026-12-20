@@ -1,0 +1,18 @@
+name = "26.4 Fyoncle's 3D Trims"
+filename = "26.4 Fyoncle's 3D Trims.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ik3Z3RFx/versions/lEzYoyen/Fyoncle%27s%203D%20Trims.zip"
+hash-format = "sha1"
+hash = "e9812ba5c629a805af18ba908dde1bd92e014673"
+
+[update.modrinth]
+mod-id = "Ik3Z3RFx"
+version = "lEzYoyen"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Fyoncle's 3D Trims.zip"
+borrar = ["assets/minecraft/shaders/core/rendertype_entity_translucent_cull.fsh", "assets/minecraft/shaders/core/rendertype_entity_translucent_cull.vsh", "overlay_34/assets/minecraft/shaders/core/rendertype_entity_translucent_cull.fsh", "overlay_34/assets/minecraft/shaders/core/rendertype_entity_translucent_cull.vsh", "overlay_42/assets/minecraft/shaders/core/rendertype_item_entity_translucent_cull.fsh", "overlay_42/assets/minecraft/shaders/core/rendertype_item_entity_translucent_cull.vsh", "overlay_63/assets/minecraft/shaders/core/rendertype_item_entity_translucent_cull.fsh", "overlay_69/assets/minecraft/shaders/core/rendertype_item_entity_translucent_cull.fsh", "overlay_84/assets/minecraft/shaders/core/item.fsh"]
+renombrar = []

@@ -1,0 +1,12 @@
+name = "Visuality"
+filename = "visuality-0.8.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rI0hvYcd/versions/uSsqGbKU/visuality-0.8.0%2B26.4.jar"
+hash-format = "sha1"
+hash = "6ae9c92a8ee1b01fa41f9e691958150384471b4a"
+
+[update.modrinth]
+mod-id = "rI0hvYcd"
+version = "uSsqGbKU"

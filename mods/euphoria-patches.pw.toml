@@ -1,0 +1,12 @@
+name = "Euphoria Patches"
+filename = "EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/RLCsf0fB/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar"
+hash-format = "sha1"
+hash = "c30d00421e6e2111c9339fa79a1bf7dbcc5bf510"
+
+[update.modrinth]
+mod-id = "4H6sumDB"
+version = "RLCsf0fB"

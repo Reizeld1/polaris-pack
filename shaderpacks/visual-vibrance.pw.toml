@@ -1,0 +1,12 @@
+name = "Visual Vibrance"
+filename = "Visual-Vibrance-v0.3.5a.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/l6Uqs2fS/versions/zGC385Y8/Visual-Vibrance-v0.3.5a.zip"
+hash-format = "sha1"
+hash = "e60e5c1ea1243bf93798ddd34b4a70202781cab8"
+
+[update.modrinth]
+mod-id = "l6Uqs2fS"
+version = "zGC385Y8"

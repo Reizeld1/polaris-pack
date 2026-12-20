@@ -1,0 +1,18 @@
+name = "26.4 Panorama of a wheat field by Beluimem"
+filename = "26.4 Panorama of a wheat field by Beluimem.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/emdEPx2h/versions/NkoveGOs/Panorama%20of%20a%20wheat%20field%20by%20Beluimem.zip"
+hash-format = "sha1"
+hash = "3f1598e2a9c28a1973a367ef39d3434050d96fab"
+
+[update.modrinth]
+mod-id = "emdEPx2h"
+version = "NkoveGOs"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Panorama of a wheat field by Beluimem.zip"
+borrar = []
+renombrar = []

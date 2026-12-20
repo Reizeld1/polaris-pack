@@ -1,0 +1,12 @@
+name = "Mizuno's Connected Glass 1.6"
+filename = "Mizuno's Connected Glass 1.6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qbZmMHUH/versions/Mby8ab6U/Mizuno%27s%20Connected%20Glass%201.6.zip"
+hash-format = "sha1"
+hash = "dd1576856069a609101acfc09333cd256cd351af"
+
+[update.modrinth]
+mod-id = "qbZmMHUH"
+version = "Mby8ab6U"

@@ -1,0 +1,18 @@
+name = "Realistic Cats 26.4 (adaptado)"
+filename = "Realistic Cats 26.4 (adaptado).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RPrIU0O0/versions/4jq3EUGt/Realistic%20Cats%20-%20MC%201.21%20-%201.0.0.zip"
+hash-format = "sha1"
+hash = "54c3d9e72d1d2634393a2534ed41fdea5e0edd52"
+
+[update.modrinth]
+mod-id = "RPrIU0O0"
+version = "4jq3EUGt"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/Realistic Cats 26.4 (adaptado).zip"
+borrar = ["assets/minecraft/textures/entity/cat.properties.txt"]
+renombrar = [["assets/minecraft/textures/entity/cat/calico.png", "assets/minecraft/textures/entity/cat/cat_calico.png"], ["assets/minecraft/textures/entity/cat/white.png", "assets/minecraft/textures/entity/cat/cat_white.png"], ["assets/minecraft/textures/entity/cat/all_black.png", "assets/minecraft/textures/entity/cat/cat_all_black.png"], ["assets/minecraft/textures/entity/cat/black.png", "assets/minecraft/textures/entity/cat/cat_black.png"], ["assets/minecraft/textures/entity/cat/ragdoll.png", "assets/minecraft/textures/entity/cat/cat_ragdoll.png"], ["assets/minecraft/textures/entity/cat/tabby.png", "assets/minecraft/textures/entity/cat/cat_tabby.png"], ["assets/minecraft/textures/entity/cat/siamese.png", "assets/minecraft/textures/entity/cat/cat_siamese.png"], ["assets/minecraft/textures/entity/cat/jellie.png", "assets/minecraft/textures/entity/cat/cat_jellie.png"], ["assets/minecraft/textures/entity/cat/british_shorthair.png", "assets/minecraft/textures/entity/cat/cat_british_shorthair.png"], ["assets/minecraft/textures/entity/cat/red.png", "assets/minecraft/textures/entity/cat/cat_red.png"], ["assets/minecraft/textures/entity/cat/persian.png", "assets/minecraft/textures/entity/cat/cat_persian.png"]]

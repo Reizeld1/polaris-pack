@@ -1,0 +1,12 @@
+name = "Punchy! - First person animations"
+filename = "punchy-3.2d-fabric-26.4-26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8aoMKplv/versions/oVHq59ki/punchy-3.2d-fabric-26.4-26.4.1.jar"
+hash-format = "sha1"
+hash = "6bd92a0eed108f0ddbd996d7c2adcf94f11c45b6"
+
+[update.modrinth]
+mod-id = "8aoMKplv"
+version = "oVHq59ki"

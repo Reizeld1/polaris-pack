@@ -1,0 +1,18 @@
+name = "26.4 AL's Zombies Revamped 1.7.1"
+filename = "26.4 AL's Zombies Revamped 1.7.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/upxmhLsL/versions/sN7ENar9/AL%27s%20Zombies%20Revamped%201.7.1.zip"
+hash-format = "sha1"
+hash = "9e8559e4e65d854aa4e10280a3d2f484b4e9429e"
+
+[update.modrinth]
+mod-id = "upxmhLsL"
+version = "sN7ENar9"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 AL's Zombies Revamped 1.7.1.zip"
+borrar = ["assets/minecraft/optifine/cem/husk_baby.jem", "assets/minecraft/optifine/cem/husk_baby.properties", "assets/minecraft/optifine/cem/husk_baby2.jem", "assets/minecraft/optifine/cem/zombie_baby.properties", "assets/minecraft/optifine/cem/zombie_baby2.jem"]
+renombrar = [["assets/minecraft/optifine/cem/zombie_baby.jem", "assets/minecraft/optifine/cem/giant.jem"]]

@@ -1,0 +1,18 @@
+name = "26.4 Brush+Juice-5.4.0 (arreglado)"
+filename = "26.4 Brush+Juice-5.4.0 (arreglado).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ulXVKXEC/versions/XCPEnuWN/Brush%2BJuice-5.4.0.zip"
+hash-format = "sha1"
+hash = "a630eace0e90b52c650b696a1b622b8c3abb2088"
+
+[update.modrinth]
+mod-id = "ulXVKXEC"
+version = "XCPEnuWN"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Brush+Juice-5.4.0 (arreglado).zip"
+borrar = ["assets/minecraft/models/block/farmland_moist.json"]
+renombrar = []

@@ -1,0 +1,12 @@
+name = "MossyLib"
+filename = "MossyLib-2.2.0+26.4+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ffLDUGbm/versions/2A7ZNTYv/MossyLib-2.2.0%2B26.4%2Bfabric.jar"
+hash-format = "sha1"
+hash = "1637ef8f06f8ff8a02310df9a7d77e916c9ff491"
+
+[update.modrinth]
+mod-id = "ffLDUGbm"
+version = "2A7ZNTYv"

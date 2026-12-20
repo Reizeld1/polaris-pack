@@ -1,0 +1,12 @@
+name = "Redstone Tweaks 2.5.7"
+filename = "Redstone Tweaks 2.5.7.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RvfAlf4Z/versions/qvYbloXf/Redstone%20Tweaks%202.5.7.zip"
+hash-format = "sha1"
+hash = "b69d345f820f03fdea77a2adada1810d6761bdd3"
+
+[update.modrinth]
+mod-id = "RvfAlf4Z"
+version = "qvYbloXf"

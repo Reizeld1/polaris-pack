@@ -1,0 +1,12 @@
+name = "Not Enough Animations"
+filename = "notenoughanimations-fabric-1.12.8-mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/I7yBq24r/notenoughanimations-fabric-1.12.8-mc26.4.jar"
+hash-format = "sha1"
+hash = "56c1ab56f8835485260f2650e46695a6dbcdcffd"
+
+[update.modrinth]
+mod-id = "MPCX6s5C"
+version = "I7yBq24r"

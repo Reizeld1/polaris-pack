@@ -1,0 +1,12 @@
+name = "Presence Footsteps"
+filename = "PresenceFootsteps-1.15.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rcTfTZr3/versions/aJZyhTdm/PresenceFootsteps-1.15.0%2B26.4.jar"
+hash-format = "sha1"
+hash = "4671c3d2c065e19656589eb46beb38798116e322"
+
+[update.modrinth]
+mod-id = "rcTfTZr3"
+version = "aJZyhTdm"

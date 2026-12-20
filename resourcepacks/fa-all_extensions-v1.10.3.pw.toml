@@ -1,0 +1,12 @@
+name = "FA+All_Extensions-v1.10.3"
+filename = "FA+All_Extensions-v1.10.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YAVTU8mK/versions/vrCmJytA/FA%2BAll_Extensions-v1.10.3.zip"
+hash-format = "sha1"
+hash = "c6394c5dac5e2194a3ba3b069174c3e2a46e0e0b"
+
+[update.modrinth]
+mod-id = "YAVTU8mK"
+version = "vrCmJytA"

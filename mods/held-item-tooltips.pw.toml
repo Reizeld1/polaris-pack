@@ -1,0 +1,12 @@
+name = "Held Item Tooltips"
+filename = "helditemtooltips-v26.4.0-mc26.4.x+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3wWtgZGB/versions/liKJFGy6/helditemtooltips-v26.4.0-mc26.4.x%2Bfabric.jar"
+hash-format = "sha1"
+hash = "4933779f09744fe368b497a04e9504e5ea7ea4bd"
+
+[update.modrinth]
+mod-id = "3wWtgZGB"
+version = "liKJFGy6"

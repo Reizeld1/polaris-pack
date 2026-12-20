@@ -1,0 +1,12 @@
+name = "Amethyst Shaders"
+filename = "AmethystShaders_2.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LypdYQ63/versions/mULXIH2t/AmethystShaders_2.4.zip"
+hash-format = "sha1"
+hash = "31e4f1555bf17fb341c82c48a034c8d4ec10e3e7"
+
+[update.modrinth]
+mod-id = "LypdYQ63"
+version = "mULXIH2t"

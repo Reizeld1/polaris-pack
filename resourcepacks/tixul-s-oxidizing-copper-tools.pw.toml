@@ -1,0 +1,12 @@
+name = "Tixul's Oxidizing Copper Tools"
+filename = "Tixul's Oxidizing Copper Tools.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fkEvrT75/versions/FcO6q7fx/Tixul%27s%20Oxidizing%20Copper%20Tools.zip"
+hash-format = "sha1"
+hash = "64aaa1c556295cf82ecef9a49f6e8ff5506fb130"
+
+[update.modrinth]
+mod-id = "fkEvrT75"
+version = "FcO6q7fx"

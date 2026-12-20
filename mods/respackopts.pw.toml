@@ -1,0 +1,12 @@
+name = "Respackopts"
+filename = "respackopts-26.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TiF5QWZY/versions/abmr5ZOu/respackopts-26.4.0.jar"
+hash-format = "sha1"
+hash = "716cb7e885325b9799a92a1d69ffbaec120517bc"
+
+[update.modrinth]
+mod-id = "TiF5QWZY"
+version = "abmr5ZOu"

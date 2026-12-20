@@ -1,0 +1,18 @@
+name = "26.4 Banner Pattern Clarity v1.6"
+filename = "26.4 Banner Pattern Clarity v1.6.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Uigm3P2d/versions/doQbX6sY/Banner%20Pattern%20Clarity%20v1.6.zip"
+hash-format = "sha1"
+hash = "6a27252725de4c9f8c28e3fb9b4044d2e9487b0e"
+
+[update.modrinth]
+mod-id = "Uigm3P2d"
+version = "doQbX6sY"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Banner Pattern Clarity v1.6.zip"
+borrar = []
+renombrar = []

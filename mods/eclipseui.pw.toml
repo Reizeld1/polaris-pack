@@ -1,0 +1,12 @@
+name = "EclipseUI"
+filename = "EclipseUI-fabric-1.0.5-fabric-26.4-rc-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/99cGtHRy/versions/xPE6TCR0/EclipseUI-fabric-1.0.5-fabric-26.4-rc-1.jar"
+hash-format = "sha1"
+hash = "df76efc95c7a5bb81185a823ebbbfe551e1c26bc"
+
+[update.modrinth]
+mod-id = "99cGtHRy"
+version = "xPE6TCR0"

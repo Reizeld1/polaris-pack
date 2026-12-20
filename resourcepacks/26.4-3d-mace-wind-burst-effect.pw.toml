@@ -1,0 +1,18 @@
+name = "26.4 3D Mace Wind Burst Effect"
+filename = "26.4 3D Mace Wind Burst Effect.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7H2akMot/versions/1bpDyxEl/3D%20Mace%20Wind%20Burst%20Effect.zip"
+hash-format = "sha1"
+hash = "f36067c9992e08f58d8aaf54af4adaf5e95bfff2"
+
+[update.modrinth]
+mod-id = "7H2akMot"
+version = "1bpDyxEl"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 3D Mace Wind Burst Effect.zip"
+borrar = []
+renombrar = []

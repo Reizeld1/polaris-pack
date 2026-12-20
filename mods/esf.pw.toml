@@ -1,0 +1,12 @@
+name = "[ESF] Entity Sound Features"
+filename = "entity_sound_features-0.8.3-26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/IMuO8COj/versions/3bs2Gq9K/entity_sound_features-0.8.3-26.4-fabric.jar"
+hash-format = "sha1"
+hash = "1a8b71faeadcab65140229ee6b6b4cbed058c31a"
+
+[update.modrinth]
+mod-id = "IMuO8COj"
+version = "3bs2Gq9K"

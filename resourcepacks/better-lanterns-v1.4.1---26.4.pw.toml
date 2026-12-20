@@ -1,0 +1,12 @@
+name = "Better Lanterns v1.4.1 - 26.4"
+filename = "Better Lanterns v1.4.1 - 26.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PGGrfcvL/versions/WinXZxj9/Better%20Lanterns%20v1.4.1%20-%2026.4.zip"
+hash-format = "sha1"
+hash = "2e3c6dfcac543daed9a6f29285f5018dbbe0b24e"
+
+[update.modrinth]
+mod-id = "PGGrfcvL"
+version = "WinXZxj9"

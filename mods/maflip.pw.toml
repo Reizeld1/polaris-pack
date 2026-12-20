@@ -1,0 +1,13 @@
+name = "MaFlip"
+filename = ""
+side = "client"
+pagina = "https://www.curseforge.com/minecraft/mc-mods/maflip"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = ""
+
+[update.curseforge]
+project-id = 1710203
+file-id = 10212377

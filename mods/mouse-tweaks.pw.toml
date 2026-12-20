@@ -1,0 +1,12 @@
+name = "Mouse Tweaks"
+filename = "MouseTweaks-fabric-mc26.4-2.32.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aC3cM3Vq/versions/pzdze2tj/MouseTweaks-fabric-mc26.4-2.32.jar"
+hash-format = "sha1"
+hash = "aea277ce9295e7ad93cc6430625113fd2eac0039"
+
+[update.modrinth]
+mod-id = "aC3cM3Vq"
+version = "pzdze2tj"

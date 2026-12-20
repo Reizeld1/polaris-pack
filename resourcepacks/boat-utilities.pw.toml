@@ -1,0 +1,12 @@
+name = "Boat Utilities"
+filename = "Boat Utilities.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eAblGSz6/versions/NLjU4cNZ/Boat%20Utilities.zip"
+hash-format = "sha1"
+hash = "6bbdbc28d3e5c62d5e91322792bab27c5dc62eb2"
+
+[update.modrinth]
+mod-id = "eAblGSz6"
+version = "NLjU4cNZ"

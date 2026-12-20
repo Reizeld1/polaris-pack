@@ -1,0 +1,12 @@
+name = "Inventory Particles"
+filename = "InventoryParticles-5.1.0+26.4+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XYnKrsxH/versions/bXyOw8Qo/InventoryParticles-5.1.0%2B26.4%2Bfabric.jar"
+hash-format = "sha1"
+hash = "839d2d8c4f20f16ddecdabb10a0ccda1db2a3bf3"
+
+[update.modrinth]
+mod-id = "XYnKrsxH"
+version = "bXyOw8Qo"

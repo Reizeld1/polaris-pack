@@ -1,0 +1,18 @@
+name = "26.4 Fresh Flower Pots Rotated"
+filename = "26.4 Fresh Flower Pots Rotated.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BrcYkHFu/versions/UeklRUBx/%C2%A73Fresh%20%C2%A7bFlower%20Pots%20Rotated.zip"
+hash-format = "sha1"
+hash = "d22b3da6944ea554847ae53a113dd4f34496d7a9"
+
+[update.modrinth]
+mod-id = "BrcYkHFu"
+version = "UeklRUBx"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Fresh Flower Pots Rotated.zip"
+borrar = []
+renombrar = []

@@ -1,0 +1,12 @@
+name = "Searchables"
+filename = "Searchables-fabric-26.4-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fuuu3xnx/versions/94oAHeMG/Searchables-fabric-26.4-1.0.1.jar"
+hash-format = "sha1"
+hash = "6f2be5f22cb32cdbc872f095ce1f01f422593e31"
+
+[update.modrinth]
+mod-id = "fuuu3xnx"
+version = "94oAHeMG"

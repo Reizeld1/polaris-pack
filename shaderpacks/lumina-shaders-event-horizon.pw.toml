@@ -1,0 +1,13 @@
+name = "Lumina Shaders - Event Horizon"
+filename = ""
+side = "client"
+pagina = "https://www.curseforge.com/minecraft/shaders/lumina-shaders-event-horizon"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = ""
+
+[update.curseforge]
+project-id = 1481177
+file-id = 8253592

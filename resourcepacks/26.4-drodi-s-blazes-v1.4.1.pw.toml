@@ -1,0 +1,18 @@
+name = "26.4 Drodi's Blazes [V1.4.1]"
+filename = "26.4 Drodi's Blazes [V1.4.1].zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8VQ6comv/versions/8khtNiYp/%C2%A74Drodi%27s%20Blazes%20%5BV1.4.1%5D.zip"
+hash-format = "sha1"
+hash = "a14144fad533c00d413e307687320ec44441ee56"
+
+[update.modrinth]
+mod-id = "8VQ6comv"
+version = "8khtNiYp"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Drodi's Blazes [V1.4.1].zip"
+borrar = []
+renombrar = []

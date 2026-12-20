@@ -1,0 +1,12 @@
+name = "Drigo 3D Lantern's x Punchy"
+filename = "Drigo 3D Lantern's x Punchy.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X4S78Ho4/versions/QOcINZ2E/Drigo%203D%20Lantern%27s%20x%20Punchy.zip"
+hash-format = "sha1"
+hash = "be467ad8ed1d7823e13c3d61361aa70ff74dd6aa"
+
+[update.modrinth]
+mod-id = "X4S78Ho4"
+version = "QOcINZ2E"

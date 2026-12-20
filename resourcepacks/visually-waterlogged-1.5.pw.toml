@@ -1,0 +1,12 @@
+name = "Visually-Waterlogged-1.5"
+filename = "Visually-Waterlogged-1.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FuRfUG4B/versions/qEOZEoOp/Visually-Waterlogged-1.5.zip"
+hash-format = "sha1"
+hash = "d096ff90f57a9a353fdc6bd0a3728386cecd86e3"
+
+[update.modrinth]
+mod-id = "FuRfUG4B"
+version = "qEOZEoOp"

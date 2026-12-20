@@ -1,0 +1,12 @@
+name = "Rethoughted Spawn Eggs"
+filename = "Rethoughted Spawn Eggs.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yE1XChcU/versions/Ujga7g3R/Rethoughted%20Spawn%20Eggs.zip"
+hash-format = "sha1"
+hash = "017ccb777844294d3f8bf240517cbdd9400d7873"
+
+[update.modrinth]
+mod-id = "yE1XChcU"
+version = "Ujga7g3R"

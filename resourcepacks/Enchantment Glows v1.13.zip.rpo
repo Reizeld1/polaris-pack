@@ -1,0 +1,36 @@
+{
+    outlines: {
+        firstPerson: "extraThin",
+        thirdPerson: "extraThin",
+        gui: "off",
+        ground: "off",
+        fixed: "off"
+    },
+    appearance: {
+        vibrantTextures: true,
+        glowColor: "purple",
+        shieldStyle: "model",
+        maceStyle: "model",
+        totemStyle: "model",
+        popTotem: "extraThin"
+    },
+    extraSettings: {
+        customSounds: {
+            generalVolume: 50.0,
+            swordSounds: true,
+            tridentSound: false,
+            maceSound: false
+        },
+        allowCustomTextures: {
+            swords: false,
+            axes: false,
+            pickaxes: false,
+            shovels: false,
+            hoes: false,
+            spears: false
+        },
+        glowParticles: true,
+        lowerShield: false,
+        shaderGlow: true
+    }
+}

@@ -1,0 +1,12 @@
+name = "LibJF"
+filename = "libjf-26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WKwQAwke/versions/ARljqOgf/libjf-26.4.1.jar"
+hash-format = "sha1"
+hash = "72f00150ab5dbcba5ff1cae9143c298395db6a5c"
+
+[update.modrinth]
+mod-id = "WKwQAwke"
+version = "ARljqOgf"

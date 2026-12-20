@@ -1,0 +1,12 @@
+name = "E-LITE shaders (MakeUp edit)"
+filename = "§lE-LITE shaders 5.1.5.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LTvf5Tji/versions/gfNItgXw/%C2%A7lE-LITE%20shaders%205.1.5.zip"
+hash-format = "sha1"
+hash = "c916e7ea5af73943d129e6d8c84f7c78f03ff1ba"
+
+[update.modrinth]
+mod-id = "LTvf5Tji"
+version = "gfNItgXw"

@@ -1,0 +1,12 @@
+name = "Unique Potions By Blond 26.4 - 1.14 - 1.2.7"
+filename = "Unique Potions By Blond 26.4 - 1.14 - 1.2.7.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X8ITp3OI/versions/fTFktz0e/Unique%20Potions%20By%20Blond%2026.4%20-%201.14%20-%201.2.7.zip"
+hash-format = "sha1"
+hash = "c264d8e49d120e831a9954993b7f7833c9f24104"
+
+[update.modrinth]
+mod-id = "X8ITp3OI"
+version = "fTFktz0e"

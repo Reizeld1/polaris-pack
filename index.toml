@@ -1,0 +1,1087 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "56fea0e89500260e7a525bd1a17576c9c71b035a207a3ddd5ffba0e75173b07f"
+preserve = true
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "1a77cc2987161277834544069db9665f97ec5845dac81f2aedb09df61a1401f1"
+metafile = true
+
+[[files]]
+file = "mods/accurate-block-placement-reborn.pw.toml"
+hash = "127654a631b29c1c0ad356142687dd503c68023e89bba0856730d6e8d9244eee"
+metafile = true
+
+[[files]]
+file = "mods/advancements-reloaded.pw.toml"
+hash = "163a98b00aa1bfcd5751ef32b067623b875d013a09ec98934d4e500c7e38a4c5"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "29cb48b84b85a87b4508e64f66552152ffd1936bd65afd3d9e9140ffe81d66f5"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "4d615fb18fc3f4e076dfc4b4747901a4c9ed26f0d8b89170d2384ba204aa9741"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "1312cff34b69a123083da088535b59380fb967231158d56c1fb864b81b434885"
+metafile = true
+
+[[files]]
+file = "mods/better-clouds.pw.toml"
+hash = "03b0e3413862faef204f88937cda0ebb0dab28a4eccb75698bffc76624e2b86b"
+metafile = true
+
+[[files]]
+file = "mods/better-render-distance.pw.toml"
+hash = "30862f647ac4cb0595746bf96afa2e0766eeae660845fedf3e1b0639b7ef4abc"
+metafile = true
+
+[[files]]
+file = "mods/better-stats.pw.toml"
+hash = "81b4d0881ecee8b42529f401380c7be7e52b2ef70e014aaaf27fd0fabc650799"
+metafile = true
+
+[[files]]
+file = "mods/carcaj-1.2.0.jar"
+hash = "c55353816233b48df06dd0a12669b76290d1d53022e37471c009714372fd3c1a"
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "e420fdb4b6aececf6d5b052f95cffc22261137abf992cb6e1c097b50ceb0a050"
+metafile = true
+
+[[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "c9232cba214b42ea3770bedf6dd57202da2a2b83218afc012f87e3222ef86e4d"
+metafile = true
+
+[[files]]
+file = "mods/cinematic-zoom-fabric.pw.toml"
+hash = "0b15224b3bb07a2e38240e3f62e26e95386f2dd1a2f39991f3e77082b7b0da9b"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "2bdd2f5f1a3156a24bcc6c5475b8877755d74bcfe209404c14c30e3bce787e39"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "8d510049a595b591d3808d1f52e4594d72ca9a95be46c2fe3ce8dc89ffe36726"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "d90e24e2e506f820f12f8e470f7574a54671003c9f13dc83f2cb0d95a360fef8"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "f34ca09b4a89e4581c744309b38e9971f124138249df48b2f006aa9c7fbb15c2"
+metafile = true
+
+[[files]]
+file = "mods/cut-through.pw.toml"
+hash = "ca20b16171e7df13c557c6df70b8d29f1850a901864a005eeace087cf6693955"
+metafile = true
+
+[[files]]
+file = "mods/dark-loading-screen.pw.toml"
+hash = "d793fff76bda002495bee912a732746b1754619dd4966a53b36c86fa41bf1b7f"
+metafile = true
+
+[[files]]
+file = "mods/detail-armor-bar-reconstructed.pw.toml"
+hash = "422d01eb9636f153322d2808cf65cd811a5ffed13e8c813025cca6ce8a3b2926"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "290e8b3c1b720246caa0bbf26205f2a1a89f38ca90cd8ea3cd3c90ec6c7f81ae"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "54582ed4af444e60fe5796b70d1bfc997a4211357323b3a7d97f561bf2dfef5c"
+metafile = true
+
+[[files]]
+file = "mods/eclipseui.pw.toml"
+hash = "e3d7fe2c59fa264fe33bed7a6fcf38904840e8ef06f6f404c6eb62e06a85a864"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "796c9121f62ecb0453772e446e9af6eb9e5089b79ca38ef295a40628a7c8c594"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "a0641d61f539846387de0a0a53e1827592eac92763ad04ad48e3c10c13d6de11"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "285ad872503f24a10a87ab9f7589ffaf77be16ea685f424bf688174b8ad3fafc"
+metafile = true
+
+[[files]]
+file = "mods/esf.pw.toml"
+hash = "f35a70f4498df83778e88dcc2acefd6eb5f77ea4780a5e6a55ad6112cf990f5a"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "04e25100f9a38c022a773fd958f7c1e1ef086c2cdf681fa09d1993b3421b899e"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "24e6bde05c2247b22cb6efcb38c8a9ed9d96482bcae301b916fa6c8caf2c3158"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "cec399ca70542fbaa116c8e10c4a7ab72c8fdfc7a76d206201106865ad9ba0b9"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "c6e0617a12579b35a15e8c33ed889213902957c3aeef8e47cd4297499922a11c"
+metafile = true
+
+[[files]]
+file = "mods/fluidez-2.0.0.jar"
+hash = "98391f098fa378bc535201f909831aa4f7f29466f146b7fdd0ee6a6052b10622"
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3ffe4a303905826083ff2eb238b3ebb0b0550517defbf9e8168b398d763a35d3"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "89cf72472fb0a796112ccfc66cb17f85bc5d7a20517f9e224301e41f2ce98437"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "66c7a364c5eb09090edbec3ed10f1e975dfc435a75e4141e026bb229cb172721"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "56d1e702968bee26c2b32afad42fe569823086c9186e9b1f3411560eced542b2"
+metafile = true
+
+[[files]]
+file = "mods/held-item-tooltips.pw.toml"
+hash = "835d5c686bb0f3ed7251d06a585c362ec40385d088651766e576a30b6bb830a5"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "89b9e19a7af85d5e70c5d7d1af5dc1437614b18ff379273c656a6aaa4fff852b"
+metafile = true
+
+[[files]]
+file = "mods/immersive-hotbar.pw.toml"
+hash = "d62176dd5981f24b8ab5d5595d33765631b6835dd2024768d4a3a1d820799f32"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "e3c13a190294a7383f94a397ff5be14197ad12ba4363e415a107f3b21303e30a"
+metafile = true
+
+[[files]]
+file = "mods/inventory-particles.pw.toml"
+hash = "4261379080684648a05f3d2ef9a0fbd0f2a5284d9562990added305beb51427f"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "9089340aa159609f999cb3fde39903bc144bf407e2a461024033280b4b65ca49"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "09bf415d87f81efa279f1802bf9b32cb0c34ed58c0756e0bc6b2c2cbafd578b9"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "9c656e07f2fe91324b85e339ef60639243aad5ceedcd0a3b670a47b4fcde2cf6"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "13bff541c8e90757f5b5dd801a602b68ea1fd10eaf8f2d500fbdf911c5fc63fd"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "a688304c7f13d3131d23377527db6ea0894803a1f6fc905a1a0fb8db9bb1dc11"
+metafile = true
+
+[[files]]
+file = "mods/litefabrica.pw.toml"
+hash = "45660aa5fe4af599af098806a2c263890aea70b1feccb07a6059816e3ab1391b"
+metafile = true
+
+[[files]]
+file = "mods/maflip.pw.toml"
+hash = "6e708f2878c318fc3f09bf88cb89172ff8e4f72047c9ccb8c3601df8b8628318"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "e965884e3e22b3b1c6bfa87aca2e914db84acfea6b7220cd84268ca45becf611"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "b453305ca683d2d556e125e4b96e53e5a8d8c85d4d1ba44c18d185de6efc6f14"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "db6d8238763a67458ee0e45815fd34d727275c1e2dbfe4085e397ac7d752e389"
+metafile = true
+
+[[files]]
+file = "mods/mossylib.pw.toml"
+hash = "83924248bb2f8635502ba130e713cbdd6d04e949012ea813eef04957f54df7a1"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "1eaac883a9b84e5ca24eafe8dad1a3c94e8180b70a06bf2f8f525515f1d8d557"
+metafile = true
+
+[[files]]
+file = "mods/mru.pw.toml"
+hash = "1a7ae39b13ed7973b56d5be9a8d0f7058b058fedc59073147b9d93ab0964aa57"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "cb611e035d865bd6ebef93290b6c029cbacccf1f87b2accd9db4254d520d5a63"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "21843059f5edf886d7987cb7259aeef766ec8e9b2f695368ba908ab51efbcc47"
+metafile = true
+
+[[files]]
+file = "mods/pickup-notifications.pw.toml"
+hash = "943421965fe49f301fd00f04dcb1b2fceb97e5ce233e51831a5aae56f0f2c151"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "6846667f97041be83efe7ccb3f6f53d81bbfaccbabb80e3f1549c754d8e1a07e"
+metafile = true
+
+[[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "afb51fa0ee7dd9e215459494cb2cab728e65a60d0c7748c762516e27bc08be13"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "fa2240211bf57f42698784c71875c6e0b919c23a7285ef55a1f7568ccfe1f121"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "bd9e5b7a1f810c7e153f925c86fe533e33132fad9b71bdda3d41904d9bd54d69"
+metafile = true
+
+[[files]]
+file = "mods/resourcify.pw.toml"
+hash = "e869fd45b0e97d4ea2f60b1adff5d7195bac054af7f336c64cc886ce3cb24f95"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "e570473ec24c4816e041019a94745f0363e3398adf358a30029b04d6395e1693"
+metafile = true
+
+[[files]]
+file = "mods/scribble.pw.toml"
+hash = "03e3708da8dc440d9747f02d9384ab3c52a96b2c7fc44a3425670966e29d08f3"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "07c1c5b0ff14ae7f8283a83eae33c6dffc11618bb8f23f7e2ef8763b9e6caa9b"
+metafile = true
+
+[[files]]
+file = "mods/shoulder-surfing-reloaded.pw.toml"
+hash = "01098f41ff313b414091d281f0f24d369b68f7331d821a9c54b8cc94cc20bdbd"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "30eec1fe240f7606fab47b0f0e50483c9e3a62f23bde9048d906b3afd90f22d9"
+metafile = true
+
+[[files]]
+file = "mods/smooth-gui.pw.toml"
+hash = "3ef2fe99672140313324814e710d1fb93242acb585e9fcd4b8b81bc316945fd4"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "06c7223592e0183d7ef9faab3049f29a5c3c13c238ea2824ade9b38cb761448a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "80d6a49710782b28da125fcb1373125745427aec0b18f73509dd94c2052296b2"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "0a8c06d7e6c8bc8853fdb5118baa0e8d10c1375ed5bf3e102d27cbaf9b30b248"
+metafile = true
+
+[[files]]
+file = "mods/sound.pw.toml"
+hash = "ba36005dd0442d84404abeef2f7b2a9ca34a1cc7884ff61225940956afd91eb0"
+metafile = true
+
+[[files]]
+file = "mods/status-effect-bars.pw.toml"
+hash = "7f05f0331900582a62d479b59f86efa40ff033ee7e52e71cea0f0db44cf2aa27"
+metafile = true
+
+[[files]]
+file = "mods/sway.pw.toml"
+hash = "e8ef7d3659805fb2b620398b41f2ddbecafb87109fe1e86528ca16b916ee720e"
+metafile = true
+
+[[files]]
+file = "mods/tcdcommons.pw.toml"
+hash = "8bbdd8a1e533f80b9ff82a93389c4a8442cb5fb60692ee29b056c859a6f23de7"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "4c066a7b1e37dbe61706c1a9ee44241212bbd3d72480cfffe6077c7666a22f1f"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "2b1e0e0681af3d58a0bc4211f7a903790f68b564eb1bbc2cefe8cdb1dbf3cda1"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "8217883417f8f3bd83497d97158afaf295ea9a88c079ca51d9d8d256adf26859"
+metafile = true
+
+[[files]]
+file = "polaris-parches/26.4 3D Mace Wind Burst Effect.zip"
+hash = "f0eb202af0c97d84cde3d62c719a58690537e0d94cbe1ad7b069845d010977a5"
+
+[[files]]
+file = "polaris-parches/26.4 AL's Skeletons Revamped 1.8.3.zip"
+hash = "82829bf3d2afd6cd0e45ad33b158ab391b2a542f71ca1340653b5ddfd95540f4"
+
+[[files]]
+file = "polaris-parches/26.4 AL's Zombies Revamped 1.7.1.zip"
+hash = "e5cf8c151babbc25386559aac08d3487b9a3527e4369ae5fb28342ec40a0d5b2"
+
+[[files]]
+file = "polaris-parches/26.4 Amazing Mace 3D.zip"
+hash = "fa9a5e668b558837f15620e9b4afebd33578874f91e3b64c231604bde06c4ac4"
+
+[[files]]
+file = "polaris-parches/26.4 Armory Reforged v1.1 (arreglado).zip"
+hash = "b6b29e9f54b43ff77d969673b50dab8dabcce7b4428662d8e5332628a96b7bb5"
+
+[[files]]
+file = "polaris-parches/26.4 armory-conglomery-v2.2.zip"
+hash = "262e080bd876336026ea6e13ac67c26810ec4c03849d7029672c33e4ca6ffe85"
+
+[[files]]
+file = "polaris-parches/26.4 Atmospheric Skies & Fog 1.3.zip"
+hash = "e0c8f3f7b2080792a91b9297e4be04f32a4f4065473ead0a54fbd24b968ef5a9"
+
+[[files]]
+file = "polaris-parches/26.4 Banner Pattern Clarity v1.6.zip"
+hash = "da9e5819a2b2089cd85b2ac53234ba2ffa95910fb6c35158f53c2cf9cc530e9a"
+
+[[files]]
+file = "polaris-parches/26.4 Ben's Bundles 1.4.zip"
+hash = "00d2c14d53c56e8be5443cd456c3d111ddc770cda8e7aadce607ab153dd376de"
+
+[[files]]
+file = "polaris-parches/26.4 Brush+Juice-5.4.0 (arreglado).zip"
+hash = "d280d9204dee20564cf6c4b648a83f371aee27dc2f199a7bfd709a0acf11bacc"
+
+[[files]]
+file = "polaris-parches/26.4 Bushier Bushes.zip"
+hash = "755b86c701edf6281a5976155e7c5d8a48e8fcccd0f28fd46fa5d26bc04cdf67"
+
+[[files]]
+file = "polaris-parches/26.4 Cozier Beds v1.1.zip"
+hash = "20a687b3fee4c30998d0dd019ec93116e949af13eb7611743e614bc9acd1b4da"
+
+[[files]]
+file = "polaris-parches/26.4 Creepers Reforged v1.1.2.zip"
+hash = "4a7571323076b0fb0230171fa86cfe0bd6c9ce299c04ba91f7d0ac2d0317fd37"
+
+[[files]]
+file = "polaris-parches/26.4 Drodi's Blazes [V1.4.1].zip"
+hash = "ac46bb757cf18304905b5856e7b73eadd40ef4bd44389e3e0cdec5601e9a5563"
+
+[[files]]
+file = "polaris-parches/26.4 Enchant Display v.1.8.zip"
+hash = "9dde36a3bc7d1c3f61e4832a457ddcffb21674920e32f230f2bd5f85d16ffc99"
+
+[[files]]
+file = "polaris-parches/26.4 Enchantment Enhancements v3.0.zip"
+hash = "fd1fbee3073c67da7420b82580476aa6386795a40bfa13f5210c5d57527f362f"
+
+[[files]]
+file = "polaris-parches/26.4 Fresh Flower Pots Rotated.zip"
+hash = "4826dcc8335b6cc8e218b3be846bbf5d262ffc7d44d80e0f5664eb600488b50c"
+
+[[files]]
+file = "polaris-parches/26.4 Fresh Flower Pots.zip"
+hash = "dbf7e01066a959876fc4dd9f0dd7cdc047ef520ca2213217e21422404db90126"
+
+[[files]]
+file = "polaris-parches/26.4 Fresh Weapons & Tools.zip"
+hash = "651e9493c319fb7b7929bcb1b3d0823a4e503c7b3ebc9883504fe6b764560440"
+
+[[files]]
+file = "polaris-parches/26.4 Fyoncle's 3D Trims.zip"
+hash = "5ca38f3e3e2dfe5fb2a1415eaa485bd5b5a1d6031e2bb1752246e01c6dda9b7b"
+
+[[files]]
+file = "polaris-parches/26.4 Glowy Nether Portals.zip"
+hash = "b99512b53cced64e13c96c55373d683a8da7f417b9a8b6af1e96d827bf1c2e85"
+
+[[files]]
+file = "polaris-parches/26.4 Health Bars Reforged v1.2.zip"
+hash = "455f69287d831ceacdfb75920458455ce15aed6640b0c3115706a703384128ac"
+
+[[files]]
+file = "polaris-parches/26.4 Hollowed's Discs.zip"
+hash = "3a8c86bbc5a1a6d09a81e80bc6d8531d87d4b5328500d33a97604fe70d035582"
+
+[[files]]
+file = "polaris-parches/26.4 JOURNEY LEAVES.zip"
+hash = "cee7bf599180975b5b78c03b7d0e506cc6a50189a07c6cab9f4e6ca8b7110553"
+
+[[files]]
+file = "polaris-parches/26.4 Mandalorian Armor.zip"
+hash = "fae8a2720e19b1c4c9415e5c378d210a7d2de394d3172bf018037c8bcf376fcd"
+
+[[files]]
+file = "polaris-parches/26.4 Panorama of a wheat field by Beluimem.zip"
+hash = "e94b337dfcaba33f39f672e4e9e22b71140d245ce2a3b14b82a3fa51e01e415f"
+
+[[files]]
+file = "polaris-parches/26.4 Shelviety_v2.0.zip"
+hash = "6e6bd792857afbb5c617685154afa45a2ab6ffc6f2bb1f388b0f8f5477d06706"
+
+[[files]]
+file = "polaris-parches/26.4 Shrimp's Distinct Potions [TEST].zip"
+hash = "6d50c832a5f549345d31c674f3b5dbd670bd8437b6710c5699b5376f4a8e0db3"
+
+[[files]]
+file = "polaris-parches/26.4 Stylus's Bow Retexture.zip"
+hash = "c7072f80d9970e3d24ce7708196105814c2f48ce8a9c14f601d76c6b08d10021"
+
+[[files]]
+file = "polaris-parches/26.4 True Doors 1.4.zip"
+hash = "d10584cfeb7570dd173d6d85c13c2d934fc2d0c48426ff8eb53b4a032314ce30"
+
+[[files]]
+file = "polaris-parches/26.4 Vanilla Experience+ (arreglado).zip"
+hash = "fb3beb80c327d59a7f2a33f1c301b0c42df76f1cafa0ce1e3337181a99d84940"
+
+[[files]]
+file = "polaris-parches/26.4 Weskerson's 3D Food.zip"
+hash = "dacb2333b7d8ea74e0a2b1c4eb6feff147a68a74ac509c2fb9a26dd85aecca77"
+
+[[files]]
+file = "polaris-parches/26.4 Weskerson's 3D Items.zip"
+hash = "c1fd2afeb5c28ffa50ac9737fff670ba4218b119e699576afc5dc69e48bc7223"
+
+[[files]]
+file = "polaris-parches/26.4 Weskerson's Torches.zip"
+hash = "c1fd2afeb5c28ffa50ac9737fff670ba4218b119e699576afc5dc69e48bc7223"
+
+[[files]]
+file = "polaris-parches/FA+Player-v1.1 (sin pantalones viejos).zip"
+hash = "062220967d79403b00cd024ae08d267556c36e8b636403372f59838faf9a29f7"
+
+[[files]]
+file = "polaris-parches/Realistic Cats 26.4 (adaptado).zip"
+hash = "50bc0b8f45269884e9f546a3589e8682b82462f096dd6b5e36a2a923972b9c93"
+
+[[files]]
+file = "resourcepacks/26.4 3D Mace (arreglado).zip"
+hash = "9a8fee431373dd432df306ebb35f61fc060aa5f9d9d8a7d05dde1a389f12f422"
+
+[[files]]
+file = "resourcepacks/26.4 Better Animal Armor 0.2.zip"
+hash = "b837c71c5c9e8b94e263239581050712737117fbe1e17731d6ad3e9a119a7774"
+
+[[files]]
+file = "resourcepacks/26.4 Clearer Slot Highlight.zip"
+hash = "c9c493f973ae9f6fd83e3637865d1e6238a2b64b3bf95e7ff5c0ae61ef259b2e"
+
+[[files]]
+file = "resourcepacks/26.4 Distinguished GUI 1.3.zip"
+hash = "2a3cda00744f4db73b85733fe38ceec79433083907d922134d1e9be138b06acf"
+
+[[files]]
+file = "resourcepacks/26.4 Emissive Glowing Ores (26.1).zip"
+hash = "08ca3e1dc506a91fb15d84b8fb9defe1c7d8c09c39eb5c29e89f1e82a06d2881"
+
+[[files]]
+file = "resourcepacks/26.4 Enhanced Evil.zip"
+hash = "a43ad5c3c7c9afc84851766085ab4b935f1b6d3d7d07bee7490ce845f25852fe"
+
+[[files]]
+file = "resourcepacks/26.4 Glowing Enchanted Tools Blue Extension V1.2 [1.21.6].zip"
+hash = "3a0637760820078c365f15e42b6ac9d35ef8a66dd5d24adb4d243d34eb991b67"
+
+[[files]]
+file = "resourcepacks/26.4 Glowing Glazed (26.1).zip"
+hash = "5e291de13306f6eafaefb492342e98c734d4aa776b855cacdea21859380fbf8d"
+
+[[files]]
+file = "resourcepacks/26.4 Glowing+Ender+Dragon.zip"
+hash = "9de55a2ce90127e137d17840895fb994c0103128f0bcbc88ec153001b5db5b3a"
+
+[[files]]
+file = "resourcepacks/26.4 Gravel GUI 1.1.10.zip"
+hash = "389b7a651b2e7be5e11721c18f27db98168e020698b170838a94970c36c4b4c4"
+
+[[files]]
+file = "resourcepacks/26.4 Hellay's Redone Enderman - v1.1.zip"
+hash = "3f2a2e74f8d31330bba9e465c3a45d49e23e3c80fe5dce7440080e05a70442e8"
+
+[[files]]
+file = "resourcepacks/26.4 KnightArmor.zip"
+hash = "4b2b2fbe788ca4d4b925d3b65bacd8f852ad83a62916862a6f36e28982a2e8ca"
+
+[[files]]
+file = "resourcepacks/26.4 KSEPSP-9-5-1.zip"
+hash = "9477bfde4354f9f64ae170b0c0413d3e0134195926f7d4132987e72353c08305"
+
+[[files]]
+file = "resourcepacks/26.4 Mizuno's x Farmer's Delight 1.5.zip"
+hash = "b1f1c9d385109e8cf7944eaaa8102a7a153e149144779d766caf331844233f38"
+
+[[files]]
+file = "resourcepacks/26.4 Ominis' Enchantments.zip"
+hash = "01e217ea2c7a0e03a48e3b3c0614d68cd4b785a94df5cb28617f461e6a2e5bb2"
+
+[[files]]
+file = "resourcepacks/26.4 Ominis' Enchantments.zip.rpo"
+hash = "1295caeda709efce0b9c44be2d5b17e086936b2af9ccd4e9b70618020b95a307"
+preserve = true
+
+[[files]]
+file = "resourcepacks/26.4 RAYs_3D_Ladders_v2.0.zip"
+hash = "a002baee43fd581f2aec659964b0df555c0da3653d93a9edbfd768be3ad697d9"
+
+[[files]]
+file = "resourcepacks/26.4 Simple Foliage.zip"
+hash = "9db4e62a54f949dbe0b6a3cb82db5f939ec8ff2eb156defdd0e1abfc7ea6cf14"
+
+[[files]]
+file = "resourcepacks/26.4 Unique Goat Horns.zip"
+hash = "0c8ab6c8e898dce1b3a1cbf56a94376b1b899b98b0fde1c4c8a5bd2fd490d188"
+
+[[files]]
+file = "resourcepacks/26.4 Vanilla Experience+ (arreglado).zip.rpo"
+hash = "accfa052309a7574fe375f1be1405ff18c29ce103235de1f25e48cc3462cdf88"
+preserve = true
+
+[[files]]
+file = "resourcepacks/26.4 villagers-refreshed-v2.zip"
+hash = "7ed6710ba746d5b2a3c10dbb9e10c6f2a217bf8243bf8146e7839d126ff9691b"
+
+[[files]]
+file = "resourcepacks/26.4-3d-mace-wind-burst-effect.pw.toml"
+hash = "9f230efa54d05bffca89c7b535724c6133147d4ae562b96fe2ced1b69e7808dc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-al-s-skeletons-revamped-1.8.3.pw.toml"
+hash = "3965565f37b39ff9508909bb8d2375e4436919238f1076e459b931add06b5f34"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-al-s-zombies-revamped-1.7.1.pw.toml"
+hash = "9bf823afc671647bcb4bcea87b3d9cb58286c963651ce9982d9992e74a412d35"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-amazing-mace-3d.pw.toml"
+hash = "900ed9249c6dbc4d989c72c6c96ee0e844e05890ed9827e6a85f0c65c5ec61d0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-armory-conglomery-v2.2.pw.toml"
+hash = "a4a6ff5e67f710dec68e56d6af01b1e545ef63e3226ed26afe4b1be60555d203"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-armory-reforged-v1.1-arreglado.pw.toml"
+hash = "fb5f50da29041ebea879f9791e5794d282b25537188d1db2897786fd252a8855"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-atmospheric-skies-fog-1.3.pw.toml"
+hash = "1c9709a3a8f4b2d6ff6bbace30084dcb7cc61f5c608be662e89a60e07ca97a60"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-banner-pattern-clarity-v1.6.pw.toml"
+hash = "54e52a96e9a2959e595ca8b724a3ff206b97cab46b8952cf6a6b72840597ef34"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-ben-s-bundles-1.4.pw.toml"
+hash = "c62fc4445fa02e04505b69e920baa62193155c9f09a16f35d2449f8d3c64d1c9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-brush-juice-5.4.0-arreglado.pw.toml"
+hash = "e38c886acad382d35042c9b795e174d167100b4da30c7415909696a1a5fd56b4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-bushier-bushes.pw.toml"
+hash = "546fc869a8186fdd7bdd64810f6cde3af2a31be22dcd5c0605af8e3419acd207"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-cozier-beds-v1.1.pw.toml"
+hash = "2da7bd37f10e2bc47556dc763144d5fbaf14124de218dfe2c164022ec4015e93"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-creepers-reforged-v1.1.2.pw.toml"
+hash = "db437c0a852a8090137ec60214e1a64abfd7534398c745b2047f9ebaa6fa396c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-drodi-s-blazes-v1.4.1.pw.toml"
+hash = "7847d8b861e2249583d60d44d7a257d502df90055a35b75d11104b440474d926"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-enchant-display-v.1.8.pw.toml"
+hash = "2a0ed4d10919188f478510164642ec40c3cb3c52fd2c27fafc69ad4194bd76d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-enchantment-enhancements-v3.0.pw.toml"
+hash = "38cca649acae2460e4d5417d41f133000554a0503dee6e059b098ae717e52b7b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-fresh-flower-pots-rotated.pw.toml"
+hash = "20f43e7f17e44c633563d577ab26a8826584a6e40e28dc0be4f5a83f38823792"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-fresh-flower-pots.pw.toml"
+hash = "ceead6f4e5b4c9681fe4e25c71365b124f9ca330b169216db91853e3064270a5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-fresh-weapons-tools.pw.toml"
+hash = "e08f555f4719966d487371d428ad8ce43d770e451d061b18bff0c5173c57ef40"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-fyoncle-s-3d-trims.pw.toml"
+hash = "c5bc2851ba99d885f1095354ab82b8fb96f251612163373782894fdd4a4188ed"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-glowy-nether-portals.pw.toml"
+hash = "8885457de50107d9fff835d1c637d5405ec8c78c29d0601181a76c0e04f3bac0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-health-bars-reforged-v1.2.pw.toml"
+hash = "0302c9ee42b341c1765ec93422c20a4c554e22245b22331214415100a99cd85f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-hollowed-s-discs.pw.toml"
+hash = "6b3bc8a95c5cdefb33390b21a95d2c27651c5470c214e19ce7952dfd1debbc8b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-journey-leaves.pw.toml"
+hash = "ec50b73b346dfc5f7826bd7a613aaa08f607a4d728b4d701a0f029fa66c1109f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-mandalorian-armor.pw.toml"
+hash = "c6809912f6d2ae050e77868041ed15c22718795bcb01dc8ef3b50f7492c311e3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-panorama-of-a-wheat-field-by-beluimem.pw.toml"
+hash = "187a073f7edd8aef6cbb870e36001e2721da1990edcf9fe099273f5d433f7444"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-shelviety_v2.0.pw.toml"
+hash = "dad2b9c53b439efec9809e90a220f4109a8de58c058ce312561710b7b33e2706"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-shrimp-s-distinct-potions-test.pw.toml"
+hash = "f808610939b8770a8d4f5e9f532206a67f40c3ad33c453dd77dc311a49698b74"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-stylus-s-bow-retexture.pw.toml"
+hash = "e5bf1a4e72174cf414c939ddd35d675643f3d52626c1c8a9838d13eb3382e37a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-true-doors-1.4.pw.toml"
+hash = "4aee73d52a212b27cbf04a82906e0855835098961186a1781a92060164b5b71b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-vanilla-experience-arreglado.pw.toml"
+hash = "23011027ee9251f7c5cfd584d9d67dbbd7d5c2c65911f05ea56c2429a6ce7395"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-weskerson-s-3d-food.pw.toml"
+hash = "3f9b5e96a6a43b9ccd3efc67eb30faac5cff92c02706644949b6397a3f368ba4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-weskerson-s-3d-items.pw.toml"
+hash = "e258e5cb2d5ed78f7733ceef53d5c5aaea3273a56ad9bf740c28480b96b312cd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/26.4-weskerson-s-torches.pw.toml"
+hash = "7c739aea728bf289a67eb3de2c55b16465bb0615075523a6ad079eed4455c16e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/al-s-piglins-revamped-2.0.pw.toml"
+hash = "aa6037f619095756cc59c8bf56e1862d842a9b44a7969e4ac755d15660d5276e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/animated-items 1.21.x-26.4 - v1.7.1.zip.rpo"
+hash = "30489fc01234bae56247fc2008a3b31c4b6bf73010cf22960b6a977bb076bd03"
+preserve = true
+
+[[files]]
+file = "resourcepacks/animated-items-1.21.x-26.4---v1.7.1.pw.toml"
+hash = "91e460adcefc22d025367a47f1ac7c4e213065290bd82ce5798b264ff607d1a2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/axy-s-honey-note-ifs-8v1.1.0.pw.toml"
+hash = "9d5c44235c9fda21c235266578c62ed37aaae546ec20721e9a3a1df41a446ff6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-lanterns-v1.4.1---26.4.pw.toml"
+hash = "853b84621b61a0d80ca85bf14f816a17fe1e1bcffa68158ede64f080644b2001"
+metafile = true
+
+[[files]]
+file = "resourcepacks/boat-utilities.pw.toml"
+hash = "045c3bf1c288f5aa7e36a2d81458f90fa0b613ec81fcd3eed7b857787eb52550"
+metafile = true
+
+[[files]]
+file = "resourcepacks/drigo-3d-lantern-s-x-punchy.pw.toml"
+hash = "6e4cb03ab5edf296bf0fb9497fc72dc34500df783b735baa06279ec86f75c8bb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Enchantment Glows v1.13.zip.rpo"
+hash = "217e5120e797b2663a51bfd1725804f739785487e4082f9173f52f4474171a94"
+preserve = true
+
+[[files]]
+file = "resourcepacks/enchantment-glows-v1.13.pw.toml"
+hash = "d08ab6ac3ce217a75fd74f21024cf747fb2393e5d4c3d0b7dd098b4e3fa0c9a3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-all_extensions-v1.10.3.pw.toml"
+hash = "e39acfce04c92c3ac8ce89962124959e1640ed070e2e0a9c9d0c57c5ebfc5a19"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-creepers-v2.2.pw.toml"
+hash = "c56caed5fa42dc4e45cd9e347ab2f88ad03b6df504f980de251144269bea431b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-details-v2.4.2.pw.toml"
+hash = "49657aaf4650d2afeeba2ce61c47b33ed88eeff051a3e2a4fd53b254523d329d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa-player-v1.1-sin-pantalones-viejos.pw.toml"
+hash = "8a6dafc966adc32094575703ca2347913c4c2a74e593c43bc25f14bcf3521cba"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops-v1.4.pw.toml"
+hash = "5fedf9941bf9fe761b409f45cb84fd4ed80c8db42e044ca5ead874a7fb5e0cb7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Farol 3D colgante.zip"
+hash = "007e4c8c3d82ff7c5d931e961b86a6b900c938a3567ed420c03bafdcef5cf288"
+
+[[files]]
+file = "resourcepacks/flower-clusters-1.2.1.pw.toml"
+hash = "38733ed44aa5d92e5e48750e6292a9fbbe1492bf91532ef1dd3ffcb105757d65"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fluffy-carpets-v1.1.pw.toml"
+hash = "e57a01ffd9b8c2a8290d51c57427486bf4474762dbcc0a978b3bd2b6b53e9292"
+metafile = true
+
+[[files]]
+file = "resourcepacks/freshanimations_v1.11.2_26.1.pw.toml"
+hash = "b40b25d761518c0d65ea6c6b296a99d96ee9d6f99996e8f7e05c0aa437301cfe"
+metafile = true
+
+[[files]]
+file = "resourcepacks/glowing-3d-armor.pw.toml"
+hash = "ebb39f0cf25c632937053b1d1e349ac3816ed3a8270d136ec97edc37e3b1c666"
+metafile = true
+
+[[files]]
+file = "resourcepacks/glowing-items.pw.toml"
+hash = "ede69dd47d3ceb8d9e3a280a8f3584c626a192c71d6c0158626f103d8a40f68f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/grass-clovers.pw.toml"
+hash = "0f3c6d0389cd83867617f89c9023c528c3a770e16b7c787c276d00bba7f0fe72"
+metafile = true
+
+[[files]]
+file = "resourcepacks/gui-s-hud-ui-edition.pw.toml"
+hash = "f00d83a1dba148ca71d26e9455fd3f716e1a4720d1bd2c9151554eb352ace8b2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/hyperpunchy-v2.8.pw.toml"
+hash = "877763b60be18a6c19e530dd0480886e03d77a3f01badde29d8beb21d6b92764"
+metafile = true
+
+[[files]]
+file = "resourcepacks/icons---enchantments-v.1.2.pw.toml"
+hash = "7d1e7d14f3527e28b16395cafcde59f1818e9b0c540f711b601db8c77827feed"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Mace Fusion 3.zip.rpo"
+hash = "4564efe024a1a35ca2e1dfd99ec2dd0dcf07606cf92b72fc59b8ab722e2cbfe3"
+preserve = true
+
+[[files]]
+file = "resourcepacks/mace-fusion-3.pw.toml"
+hash = "df5d44934b623c0e259c2f0c6fd42327e4fd1eaf0b2ff09201ee66f2999fe738"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mizuno-connected-texture-2.8.pw.toml"
+hash = "fc19212998ba9f6d759fd86ead02ed456bc7a3d041f594fa1e190a661263573c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mizuno-eating-animation-2.6.pw.toml"
+hash = "aea06b89a96c0a1df7ed7d7a08fe3d4aa2482edbdcefd26f04216c27df3ac130"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mizuno-s-connected-glass-1.6.pw.toml"
+hash = "49fb33cfd13635e3284e3743cffbffbfcacafef0f3ea65d908fbf2572073f4b6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/modern-vanilla-hud-and-gui.pw.toml"
+hash = "8e6f8c8355f979c1b380eaf2eae847ffa1a2221a647a3a56fdd5d88a886af4c6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/nicos-3d-ladders.pw.toml"
+hash = "29bfd9dbcd6c2895a5aa3ec69c4474a647d769adf2a8826ae5b7fdeabd7e2557"
+metafile = true
+
+[[files]]
+file = "resourcepacks/qrafty-s-capitalized-font-4.2.pw.toml"
+hash = "1467b6f63864307c23cbfb134af5ceba8acf797d4b7027effc75e271725080ff"
+metafile = true
+
+[[files]]
+file = "resourcepacks/realistic-cats-26.4-adaptado.pw.toml"
+hash = "b2f5ed89dbdcf56df6e8943064b6b7926b09a3fce302c77e1c34645acfbbe74b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Redstone Tweaks 2.5.7.zip.rpo"
+hash = "b792e4cb1a099625192d64c67750c9170517b57e25180a2bbf7ecc2807de693f"
+preserve = true
+
+[[files]]
+file = "resourcepacks/redstone-tweaks-2.5.7.pw.toml"
+hash = "d7f4600485d20172badb6684967ed51ab0b352a4a9e434b373a4e5eba49a6873"
+metafile = true
+
+[[files]]
+file = "resourcepacks/rethoughted-spawn-eggs.pw.toml"
+hash = "44d93bd34d48342e8dc45fb91e2f5bc4ac83207c78719d81d110ba0ebe51ab73"
+metafile = true
+
+[[files]]
+file = "resourcepacks/simple-grass-flowers-v2.0.0.pw.toml"
+hash = "c66d8308e7da55ff770b20812fe2de757461f21143c87415623e18c55dcbf9dd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Stay True 26.4.zip"
+hash = "4745ca19afe5e874d6ecc80f6edd312c3c7065fa44cf2df632f96c0f0f80e3ae"
+
+[[files]]
+file = "resourcepacks/sun-moon-fusion-3.pw.toml"
+hash = "4b2d067bcf74a9e5f5d14e388f115ef0843923cedf7c48c5ad4086fdac19e4f9"
+metafile = true
+
+[[files]]
+file = "resourcepacks/tixul-s-oxidizing-copper-tools.pw.toml"
+hash = "4c61d61ce70a02cfac1e65495176244c4497750f177ac5451b0790949fea8372"
+metafile = true
+
+[[files]]
+file = "resourcepacks/unique-potions-by-blond-26.4---1.14---1.2.7.pw.toml"
+hash = "0f9b46ee2c165d70a05085a5893938880981f1addba06efe9940c04747a3ce8f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/visually-waterlogged-1.5.pw.toml"
+hash = "d9091831b25c6f5f87b1d501df26d9b1abcf5303f2198599d7c0d46f4b46eec9"
+metafile = true
+
+[[files]]
+file = "shaderpacks/amethyst-shaders.pw.toml"
+hash = "1e596ef4e839c4ad1951a8b6e7447c55cf16ae519b49bf15d7532427cc60bc57"
+metafile = true
+
+[[files]]
+file = "shaderpacks/artshade.pw.toml"
+hash = "df623b815eb6e681efd9404461a0e2738b718a98f176da1a08ce9d9eea9231d3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/astralex.pw.toml"
+hash = "2dee1b3e41f8514b98785e18490491b04fad88fdb84392b44277979308454cb5"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "496f0029c7470742e4f23ba6179ef5a166599a420e9eef8d076db244eaab5a5f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "d951b65c323f0d6caf7ca5028c9c09ad65b4b9e280faa78ce6ab13d8aec9f9a3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "eb59838cd335bad1170ddd8f61d2abd91a32416ff231c7b119da8c96c0ea8b0e"
+metafile = true
+
+[[files]]
+file = "shaderpacks/drdestens-shaders.pw.toml"
+hash = "ed03010f5c7a412a403d48a07928b7ad1187555a9f8dc03e70b7fabb90012da3"
+metafile = true
+
+[[files]]
+file = "shaderpacks/i-like-vanilla.pw.toml"
+hash = "b9563e9149bb6f7f2a75ce3be37f25d67036f257f751edcbc4e6f73228a78ea9"
+metafile = true
+
+[[files]]
+file = "shaderpacks/lite-shaders.pw.toml"
+hash = "342ad1175fa1d7520155ac6124591967660ce99211bb51be465b5d9bb12c0d41"
+metafile = true
+
+[[files]]
+file = "shaderpacks/lumina-shaders-event-horizon.pw.toml"
+hash = "b54b7c5b662783bc736f5c25db6673f216049e883015e622aa25344ef8343c3f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+hash = "520cacfef97047f3187665163b6bff9c84397e6824917dd7b1df36b3198a3f31"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+hash = "ab52d2045cee1db2e26e64eb242ff3414bb0e4540d1be7bd12c8f0b40a3ab24d"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "ef5fb97f480a500993acab447480631e272647c351af66169824b8f20efa1a79"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "ac63d9db9c916c3c80425acbca56d29cd4952a71fbf5272c0e45bd3fbee7b24b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/super-duper-vanilla.pw.toml"
+hash = "643f4e765f49c204c78302dad7559e16c471b78192ea4ef308176b772c326b54"
+metafile = true
+
+[[files]]
+file = "shaderpacks/truelight-fx.pw.toml"
+hash = "b2ebb361ace36816adbbd88259fac8b3191d3c7623d6c73ffda540576c6745cb"
+metafile = true
+
+[[files]]
+file = "shaderpacks/visual-vibrance.pw.toml"
+hash = "2f75ed3c6e101be5b2c411433358644c63229d4570e12d30df889765c8cd22e0"
+metafile = true

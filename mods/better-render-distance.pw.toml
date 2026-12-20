@@ -1,0 +1,12 @@
+name = "Better Render Distance"
+filename = "BetterRenderDistance-1.2.3+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iRXmuz7a/versions/d4j5QWHV/BetterRenderDistance-1.2.3%2Bmc26.4.jar"
+hash-format = "sha1"
+hash = "68d6808c7d780f016594704bcf0756d05fb7eb3e"
+
+[update.modrinth]
+mod-id = "iRXmuz7a"
+version = "d4j5QWHV"

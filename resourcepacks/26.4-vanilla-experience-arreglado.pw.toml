@@ -1,0 +1,18 @@
+name = "26.4 Vanilla Experience+ (arreglado)"
+filename = "26.4 Vanilla Experience+ (arreglado).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8bf2GogI/versions/mkAZb0Yd/%C2%A76%C2%A7lVanilla%20Experience%2B%C2%A70.zip"
+hash-format = "sha1"
+hash = "2b95fad98a74a2117d8c2d80f3d969bf4b9d93ce"
+
+[update.modrinth]
+mod-id = "8bf2GogI"
+version = "mkAZb0Yd"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Vanilla Experience+ (arreglado).zip"
+borrar = []
+renombrar = []

@@ -1,0 +1,12 @@
+name = "Pickup Notifications"
+filename = "pickupnotifications-fabric-3.0.1+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wWiJfmyy/versions/Nv5MJVTL/pickupnotifications-fabric-3.0.1%2B26.4.jar"
+hash-format = "sha1"
+hash = "a3921dc371e69dd70d15f6e746df209d47aad8aa"
+
+[update.modrinth]
+mod-id = "wWiJfmyy"
+version = "Nv5MJVTL"

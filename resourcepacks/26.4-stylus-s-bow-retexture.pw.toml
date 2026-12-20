@@ -1,0 +1,18 @@
+name = "26.4 Stylus's Bow Retexture"
+filename = "26.4 Stylus's Bow Retexture.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DcPGZASP/versions/nT6MWQv8/Stylus%27s%20Bow%20Retexture.zip"
+hash-format = "sha1"
+hash = "9c4bf90c6204437fcb9805dd4a0332c0e16e4553"
+
+[update.modrinth]
+mod-id = "DcPGZASP"
+version = "nT6MWQv8"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Stylus's Bow Retexture.zip"
+borrar = []
+renombrar = []

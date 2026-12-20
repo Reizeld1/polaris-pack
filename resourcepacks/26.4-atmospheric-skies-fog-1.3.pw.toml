@@ -1,0 +1,18 @@
+name = "26.4 Atmospheric Skies & Fog 1.3"
+filename = "26.4 Atmospheric Skies & Fog 1.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bvge5vTj/versions/6poV9P7P/Atmospheric%20Skies%20%26%20Fog%201.3.zip"
+hash-format = "sha1"
+hash = "f848a80af618b3005560d1a4aeb536df36a68d6a"
+
+[update.modrinth]
+mod-id = "Bvge5vTj"
+version = "6poV9P7P"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Atmospheric Skies & Fog 1.3.zip"
+borrar = []
+renombrar = []

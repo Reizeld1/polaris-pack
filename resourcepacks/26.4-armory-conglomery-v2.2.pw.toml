@@ -1,0 +1,18 @@
+name = "26.4 armory-conglomery-v2.2"
+filename = "26.4 armory-conglomery-v2.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uJC1fwNH/versions/SBhzosuy/armory-conglomery-v2.2.zip"
+hash-format = "sha1"
+hash = "e0d70ee67890e1f6456bbdeaa8decdb1fdca6368"
+
+[update.modrinth]
+mod-id = "uJC1fwNH"
+version = "SBhzosuy"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 armory-conglomery-v2.2.zip"
+borrar = []
+renombrar = []

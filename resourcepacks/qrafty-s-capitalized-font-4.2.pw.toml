@@ -1,0 +1,12 @@
+name = "qrafty's-capitalized-font-4.2"
+filename = "qrafty's-capitalized-font-4.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FA4ebMMU/versions/VRe9pYHI/qrafty%27s-capitalized-font-4.2.zip"
+hash-format = "sha1"
+hash = "33246de5c995f67005d43a69c38185a792d4300d"
+
+[update.modrinth]
+mod-id = "FA4ebMMU"
+version = "VRe9pYHI"

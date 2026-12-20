@@ -1,0 +1,13 @@
+name = "TrueLight FX"
+filename = ""
+side = "client"
+pagina = "https://www.curseforge.com/minecraft/shaders/truelight-fx"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = ""
+
+[update.curseforge]
+project-id = 1259464
+file-id = 10198311

@@ -1,0 +1,12 @@
+name = "Ixeris"
+filename = "Ixeris-4.7.1+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/NUWq00pf/Ixeris-4.7.1%2B26.4-fabric.jar"
+hash-format = "sha1"
+hash = "58b541f6ac1463a6532134a60920b9d42350806e"
+
+[update.modrinth]
+mod-id = "p8RJPJIC"
+version = "NUWq00pf"

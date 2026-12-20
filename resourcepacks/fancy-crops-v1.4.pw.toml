@@ -1,0 +1,12 @@
+name = "Fancy Crops v1.4"
+filename = "Fancy Crops v1.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UGEVQ6t9/versions/I3d6FlUX/Fancy%20Crops%20v1.4.zip"
+hash-format = "sha1"
+hash = "a247188ff93c19045cda4344d80e3cb6e1b00494"
+
+[update.modrinth]
+mod-id = "UGEVQ6t9"
+version = "I3d6FlUX"

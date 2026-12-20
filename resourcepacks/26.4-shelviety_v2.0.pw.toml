@@ -1,0 +1,18 @@
+name = "26.4 Shelviety_v2.0"
+filename = "26.4 Shelviety_v2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tbLy8vol/versions/ADkpq9oy/%C2%A7eShelviety%C2%A70_v2.0.zip"
+hash-format = "sha1"
+hash = "2e5042bcdde044a6d52d988a6337e2b391a85ebd"
+
+[update.modrinth]
+mod-id = "tbLy8vol"
+version = "ADkpq9oy"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Shelviety_v2.0.zip"
+borrar = []
+renombrar = []

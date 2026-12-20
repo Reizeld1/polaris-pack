@@ -1,0 +1,12 @@
+name = "Glowing 3D Armor"
+filename = "Glowing 3D Armor.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WkLr6o3M/versions/BUCjpzsx/Glowing%203D%20Armor.zip"
+hash-format = "sha1"
+hash = "92dd29429a239c804dda8323957e74abfa7cdb8b"
+
+[update.modrinth]
+mod-id = "WkLr6o3M"
+version = "BUCjpzsx"

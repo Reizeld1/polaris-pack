@@ -1,0 +1,12 @@
+name = "Mizuno Connected Texture 2.8"
+filename = "Mizuno Connected Texture 2.8.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gXk3JSUR/versions/srsiwbnz/Mizuno%20Connected%20Texture%202.8.zip"
+hash-format = "sha1"
+hash = "4f5ea401f18837e02fbe40cf4e4581a57af696cb"
+
+[update.modrinth]
+mod-id = "gXk3JSUR"
+version = "srsiwbnz"

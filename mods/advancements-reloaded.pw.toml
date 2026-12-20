@@ -1,0 +1,12 @@
+name = "Advancements Reloaded"
+filename = "advancements_reloaded-0.16.0-fabric-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tLuRLqpa/versions/V2VkeLPP/advancements_reloaded-0.16.0-fabric-26.4.jar"
+hash-format = "sha1"
+hash = "6f857789de19aee86786e508a59988cb2ade0da3"
+
+[update.modrinth]
+mod-id = "tLuRLqpa"
+version = "V2VkeLPP"

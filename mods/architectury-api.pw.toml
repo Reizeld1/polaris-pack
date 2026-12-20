@@ -1,0 +1,12 @@
+name = "Architectury API"
+filename = "architectury-fabric-23.2.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/EmS8mkF6/architectury-fabric-23.2.3.jar"
+hash-format = "sha1"
+hash = "052adc8517a605d34c2d384b1b79a5e89f9a38b9"
+
+[update.modrinth]
+mod-id = "lhGA9TYQ"
+version = "EmS8mkF6"

@@ -1,0 +1,12 @@
+name = "AL's Piglins Revamped 2.0"
+filename = "AL's Piglins Revamped 2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/twztkPuQ/versions/BDxN22LK/AL%27s%20Piglins%20Revamped%202.0.zip"
+hash-format = "sha1"
+hash = "f11c8b6b551d0794858f988a729d2b7b278b5f0e"
+
+[update.modrinth]
+mod-id = "twztkPuQ"
+version = "BDxN22LK"

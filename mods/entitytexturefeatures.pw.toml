@@ -1,0 +1,12 @@
+name = "[ETF] Entity Texture Features - [Fabric & Forge]"
+filename = "entity_texture_features-7.2.10-26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/LHoVj4ck/entity_texture_features-7.2.10-26.4-fabric.jar"
+hash-format = "sha1"
+hash = "a0ff10af8c75d502c4bd0cf4c87504587f3daec5"
+
+[update.modrinth]
+mod-id = "BVzZfTc1"
+version = "LHoVj4ck"

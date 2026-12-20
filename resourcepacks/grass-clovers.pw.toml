@@ -1,0 +1,12 @@
+name = "Grass Clovers"
+filename = "Grass Clovers.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fSCYd3AA/versions/tKqqZGVI/Grass%20Clovers.zip"
+hash-format = "sha1"
+hash = "98cabaa6f32a30c01b4dc82e78000ca1051c38c3"
+
+[update.modrinth]
+mod-id = "fSCYd3AA"
+version = "tKqqZGVI"

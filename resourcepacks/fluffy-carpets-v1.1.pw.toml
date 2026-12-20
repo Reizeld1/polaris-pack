@@ -1,0 +1,12 @@
+name = "Fluffy Carpets v1.1"
+filename = "Fluffy Carpets v1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YvVQg79k/versions/2q7GowmP/Fluffy%20Carpets%20v1.1.zip"
+hash-format = "sha1"
+hash = "5914d8fe664f33b832b7181f84069e92f34dcf40"
+
+[update.modrinth]
+mod-id = "YvVQg79k"
+version = "2q7GowmP"

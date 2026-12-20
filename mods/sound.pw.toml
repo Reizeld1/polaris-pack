@@ -1,0 +1,12 @@
+name = "Sounds"
+filename = "sounds-2.7.0+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/vNi1Skhc/sounds-2.7.0%2B26.4-fabric.jar"
+hash-format = "sha1"
+hash = "b7be353e7d33112fb1be7631a584807c99e6afcd"
+
+[update.modrinth]
+mod-id = "ZouiUX7t"
+version = "vNi1Skhc"

@@ -1,0 +1,18 @@
+name = "FA+Player-v1.1 (sin pantalones viejos)"
+filename = "FA+Player-v1.1 (sin pantalones viejos).zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip"
+hash-format = "sha1"
+hash = "122e397af111e3dc5fb6b60004aad9464980f13a"
+
+[update.modrinth]
+mod-id = "TAIMVZCL"
+version = "Wj7NeGjP"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/FA+Player-v1.1 (sin pantalones viejos).zip"
+borrar = ["assets/minecraft/textures/entity/equipment/humanoid_leggings/copper.png", "assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png", "assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png", "assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png", "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png", "assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png"]
+renombrar = []

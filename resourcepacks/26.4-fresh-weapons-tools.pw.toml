@@ -1,0 +1,18 @@
+name = "26.4 Fresh Weapons & Tools"
+filename = "26.4 Fresh Weapons & Tools.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sNfe5Lxl/versions/21MyqEhG/%C2%A73Fresh%20%C2%A7bWeapons%20%26%20Tools.zip"
+hash-format = "sha1"
+hash = "d4ef45bf853f324909d26338341a80b344729006"
+
+[update.modrinth]
+mod-id = "sNfe5Lxl"
+version = "21MyqEhG"
+
+# Polaris: el autor no deja volver a subir el pack; se baja de Modrinth y se le aplica esto.
+[polaris]
+parche = "polaris-parches/26.4 Fresh Weapons & Tools.zip"
+borrar = []
+renombrar = []

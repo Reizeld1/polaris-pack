@@ -1,0 +1,12 @@
+name = "Glowing Items"
+filename = "Glowing Items.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Msl7drCU/versions/Yh8W54fg/Glowing%20Items.zip"
+hash-format = "sha1"
+hash = "1493401e2495565013f670e79f6f336e7c9f462c"
+
+[update.modrinth]
+mod-id = "Msl7drCU"
+version = "Yh8W54fg"
