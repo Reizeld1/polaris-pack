@@ -1,0 +1,159 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "56fea0e89500260e7a525bd1a17576c9c71b035a207a3ddd5ffba0e75173b07f"
+preserve = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "4d615fb18fc3f4e076dfc4b4747901a4c9ed26f0d8b89170d2384ba204aa9741"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "1312cff34b69a123083da088535b59380fb967231158d56c1fb864b81b434885"
+metafile = true
+
+[[files]]
+file = "mods/carcaj-1.2.0.jar"
+hash = "c55353816233b48df06dd0a12669b76290d1d53022e37471c009714372fd3c1a"
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "2bdd2f5f1a3156a24bcc6c5475b8877755d74bcfe209404c14c30e3bce787e39"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "d90e24e2e506f820f12f8e470f7574a54671003c9f13dc83f2cb0d95a360fef8"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "f34ca09b4a89e4581c744309b38e9971f124138249df48b2f006aa9c7fbb15c2"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "54582ed4af444e60fe5796b70d1bfc997a4211357323b3a7d97f561bf2dfef5c"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "a0641d61f539846387de0a0a53e1827592eac92763ad04ad48e3c10c13d6de11"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "24e6bde05c2247b22cb6efcb38c8a9ed9d96482bcae301b916fa6c8caf2c3158"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "cec399ca70542fbaa116c8e10c4a7ab72c8fdfc7a76d206201106865ad9ba0b9"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "c6e0617a12579b35a15e8c33ed889213902957c3aeef8e47cd4297499922a11c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "d77bd9f1aead8d361abe6bfca2dc42e37b8e90e5264e609413eade574852ea80"
+metafile = true
+
+[[files]]
+file = "mods/fluidez-2.0.0.jar"
+hash = "98391f098fa378bc535201f909831aa4f7f29466f146b7fdd0ee6a6052b10622"
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3ffe4a303905826083ff2eb238b3ebb0b0550517defbf9e8168b398d763a35d3"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "89b9e19a7af85d5e70c5d7d1af5dc1437614b18ff379273c656a6aaa4fff852b"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "e3c13a190294a7383f94a397ff5be14197ad12ba4363e415a107f3b21303e30a"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "09bf415d87f81efa279f1802bf9b32cb0c34ed58c0756e0bc6b2c2cbafd578b9"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "8c33a74fef24e0e1178ff3018c7cd441530dc064876d55b31eb8bd4bec62cbd0"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "60f7b7ec152911cfffe9aa836f1d49a40cca8295d05d37153810aa419e4e7c21"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "b453305ca683d2d556e125e4b96e53e5a8d8c85d4d1ba44c18d185de6efc6f14"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "db6d8238763a67458ee0e45815fd34d727275c1e2dbfe4085e397ac7d752e389"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "1eaac883a9b84e5ca24eafe8dad1a3c94e8180b70a06bf2f8f525515f1d8d557"
+metafile = true
+
+[[files]]
+file = "mods/pickup-notifications.pw.toml"
+hash = "943421965fe49f301fd00f04dcb1b2fceb97e5ce233e51831a5aae56f0f2c151"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "bd9e5b7a1f810c7e153f925c86fe533e33132fad9b71bdda3d41904d9bd54d69"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "9e48ed6c08ed6fcf2eaf7060452aa01d958062a79eef7eb1d3ba2f05f7939209"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "07c1c5b0ff14ae7f8283a83eae33c6dffc11618bb8f23f7e2ef8763b9e6caa9b"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "30eec1fe240f7606fab47b0f0e50483c9e3a62f23bde9048d906b3afd90f22d9"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "06c7223592e0183d7ef9faab3049f29a5c3c13c238ea2824ade9b38cb761448a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "80d6a49710782b28da125fcb1373125745427aec0b18f73509dd94c2052296b2"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "4c066a7b1e37dbe61706c1a9ee44241212bbd3d72480cfffe6077c7666a22f1f"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "93bb0dd5b986771874c178a8577b2e7449be1be3b67e9b9f568d85c6fb1d88f5"
+preserve = true

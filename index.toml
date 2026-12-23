@@ -105,11 +105,6 @@ hash = "422d01eb9636f153322d2808cf65cd811a5ffed13e8c813025cca6ce8a3b2926"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "290e8b3c1b720246caa0bbf26205f2a1a89f38ca90cd8ea3cd3c90ec6c7f81ae"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "54582ed4af444e60fe5796b70d1bfc997a4211357323b3a7d97f561bf2dfef5c"
 metafile = true
@@ -439,7 +434,7 @@ hash = "755b86c701edf6281a5976155e7c5d8a48e8fcccd0f28fd46fa5d26bc04cdf67"
 
 [[files]]
 file = "polaris-parches/26.4 Cozier Beds v1.1.zip"
-hash = "20a687b3fee4c30998d0dd019ec93116e949af13eb7611743e614bc9acd1b4da"
+hash = "ca16120add1181c70eb80dcfe7520af99db2225944314b8298fa1c036377bee1"
 
 [[files]]
 file = "polaris-parches/26.4 Creepers Reforged v1.1.2.zip"
@@ -943,11 +938,6 @@ hash = "8e6f8c8355f979c1b380eaf2eae847ffa1a2221a647a3a56fdd5d88a886af4c6"
 metafile = true
 
 [[files]]
-file = "resourcepacks/nicos-3d-ladders.pw.toml"
-hash = "29bfd9dbcd6c2895a5aa3ec69c4474a647d769adf2a8826ae5b7fdeabd7e2557"
-metafile = true
-
-[[files]]
 file = "resourcepacks/qrafty-s-capitalized-font-4.2.pw.toml"
 hash = "1467b6f63864307c23cbfb134af5ceba8acf797d4b7027effc75e271725080ff"
 metafile = true
@@ -1077,8 +1067,8 @@ hash = "643f4e765f49c204c78302dad7559e16c471b78192ea4ef308176b772c326b54"
 metafile = true
 
 [[files]]
-file = "shaderpacks/truelight-fx.pw.toml"
-hash = "b2ebb361ace36816adbbd88259fac8b3191d3c7623d6c73ffda540576c6745cb"
+file = "shaderpacks/truelightfx.pw.toml"
+hash = "a1e9d7226904d3ba6d47aa5b7707106c1654d5c0868234cd6a91caa201344cbf"
 metafile = true
 
 [[files]]

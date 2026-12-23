@@ -1,0 +1,12 @@
+name = "Shulker Box Tooltip [Fabric/Forge/NeoForge]"
+filename = "shulkerboxtooltip-fabric-5.4.4+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2M01OLQq/versions/KdyofmCJ/shulkerboxtooltip-fabric-5.4.4%2B26.4.jar"
+hash-format = "sha1"
+hash = "8222b4d1284fc0c381040991a6715fb70b8d6f34"
+
+[update.modrinth]
+mod-id = "2M01OLQq"
+version = "KdyofmCJ"

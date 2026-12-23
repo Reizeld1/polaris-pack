@@ -1,0 +1,25 @@
+{
+  "novedades": [
+    {
+      "fecha": "19 dic 2026",
+      "etiqueta": "Nuevo",
+      "tipo": "nuevo",
+      "titulo": "Bienvenidos a Polaris",
+      "texto": "El launcher del server. Instala Minecraft 26.4, Fabric y todo el pack, y se actualiza solo cada vez que lo abres."
+    },
+    {
+      "fecha": "19 dic 2026",
+      "etiqueta": "Pack",
+      "tipo": "pack",
+      "titulo": "Carcaj y Fluidez",
+      "texto": "Los dos mods hechos para el server: el carcaj en la espalda y Fluidez para más FPS."
+    },
+    {
+      "fecha": "19 dic 2026",
+      "etiqueta": "Pack",
+      "tipo": "pack",
+      "titulo": "Mochilas y cocina",
+      "texto": "Traveler's Backpack y Farmer's Delight ya vienen incluidos."
+    }
+  ]
+}

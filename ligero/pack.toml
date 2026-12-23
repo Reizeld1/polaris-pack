@@ -1,0 +1,12 @@
+name = "Polaris Ligero"
+version = "2026-12-22"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1d769ebc977b3068b8d2193c7ea9f8edad8c27f88549f97913a42afdddefa4f6"
+
+[versions]
+minecraft = "26.4"
+fabric = "0.20.1"

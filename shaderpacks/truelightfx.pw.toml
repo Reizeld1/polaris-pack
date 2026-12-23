@@ -1,0 +1,12 @@
+name = "TrueLight FX"
+filename = "TrueLightFX v5.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1KNMo6Id/versions/qQaZGlwt/TrueLightFX%20v5.3.zip"
+hash-format = "sha1"
+hash = "258eecb3f42bfaee50e435c61eaf89e8d579cb42"
+
+[update.modrinth]
+mod-id = "1KNMo6Id"
+version = "qQaZGlwt"

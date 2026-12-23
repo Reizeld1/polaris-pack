@@ -1,0 +1,12 @@
+name = "Controlling"
+filename = "Controlling-fabric-26.4-26.4.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xv94TkTM/versions/lHSh7lKA/Controlling-fabric-26.4-26.4.3.jar"
+hash-format = "sha1"
+hash = "6007e9f9c179405af9e82143cd0c7e6bab7565cd"
+
+[update.modrinth]
+mod-id = "xv94TkTM"
+version = "lHSh7lKA"
